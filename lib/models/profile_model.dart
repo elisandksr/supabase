@@ -7,7 +7,7 @@ class Profile {
 
   Profile({
     required this.id,
-    required this.username,
+    required this.username, 
     this.avatarUrl,
   });
 
